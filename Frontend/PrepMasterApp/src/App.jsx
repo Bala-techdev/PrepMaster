@@ -62,6 +62,7 @@ function ProtectedWorkspace() {
 
 function App() {
   return (
+    
     <Router>
       <AuthProvider>
         <ScrollToTop />
@@ -108,6 +109,7 @@ function App() {
                 <Route
                   path="/community/:discussionId"
                   element={<CommunityDetail />}
+
                 />
                 <Route path="/leaderboard" element={<Leaderboard />} />
                 <Route path="/achievements" element={<Achievements />} />

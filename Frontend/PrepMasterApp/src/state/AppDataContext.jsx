@@ -119,6 +119,8 @@ export function AppDataProvider({ children }) {
       const from = dateKey(addDays(new Date(), -(ACTIVITY_DAYS - 1)))
       const to = dateKey()
 
+
+
       const [
         me,
         progress,
@@ -152,6 +154,7 @@ export function AppDataProvider({ children }) {
         }
       }
 
+      
       const next = {
         me,
         progress,
