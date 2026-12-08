@@ -31,6 +31,7 @@ function normalizeInterview(raw) {
     return null
   }
 
+  
   const questionIds = isStringArray(raw.questionIds) ? raw.questionIds : []
   if (!questionIds.length) return null
 
